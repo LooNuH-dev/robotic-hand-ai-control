@@ -1,0 +1,10 @@
+pyserial>=3.5
+flask>=2.0.0
+opencv-python>=4.5.0
+mediapipe>=0.8.0
+requests>=2.25.0
+
+
+
+
+
